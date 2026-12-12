@@ -1,44 +1,23 @@
 #!/usr/bin/env bash
 set -eu
 cd "$(dirname "$0")"
-[[ $(uname) == Linux && $EUID != 0 ]] || { echo 'Use Linux as non-root'; exit 1; }
-case $(uname -m) in
-  x86_64) arch=x86 ;;
-  aarch64|arm64) arch=arm64 ;;
-  *) exit 1 ;;
-esac
-[[ $# == 4 && $4 =~ ^[a-zA-Z0-9_-]+$ ]] || { echo 'bash run.sh MB CPU true|false run-name'; exit 1; }
-AGENT_HOME=$(mktemp -d)
-export AGENT_HOME
-cleanup() {
-  if [[ -n ${pid:-} ]]; then
-    kill -TERM "$pid" 2>/dev/null || true
-    wait "$pid" || true
-  fi
-  rm -f "$AGENT_HOME"/{agent-leak-app,launcher.pid,api_keys/secret.key}
-  rmdir "$AGENT_KEY_PATH" "$AGENT_UPLOAD_DIR" "$AGENT_HOME" 2>/dev/null || true
-}
-export AGENT_PORT=15034 AGENT_UPLOAD_DIR=$AGENT_HOME/upload_files AGENT_KEY_PATH=$AGENT_HOME/api_keys
-export MEMORY_LIMIT=$1 CPU_MAX_OCCUPY=$2 MULTI_THREAD_ENABLE=$3
-export AGENT_LOG_DIR=$PWD/evidence/$4
-trap cleanup EXIT
-trap 'exit 130' INT
-trap 'exit 143' TERM
-mkdir -p "$AGENT_KEY_PATH" "$AGENT_UPLOAD_DIR" "$PWD/evidence"
-mkdir "$AGENT_LOG_DIR"
-printf agent_api_key_test > "$AGENT_KEY_PATH/secret.key"
-install -m 700 "agent-leak-app-$arch" "$AGENT_HOME/agent-leak-app"
-cd "$AGENT_HOME"
-echo "$(date -Is) $arch MEMORY_LIMIT=$1 CPU_MAX_OCCUPY=$2 MULTI_THREAD_ENABLE=$3" > "$AGENT_LOG_DIR/settings.log"
-script -qec 'echo $$ > launcher.pid; exec ./agent-leak-app' /dev/null > "$AGENT_LOG_DIR/console.log" 2>&1 &
-pid=$!
-while [[ ! -s launcher.pid ]]; do kill -0 "$pid" || exit 1; sleep .05; done
-bash "$OLDPWD/monitor.sh" "$(cat launcher.pid)" > "$AGENT_LOG_DIR/monitor.log" &
-mon=$!
-status=0
-wait "$pid" || status=$?
-unset pid
-wait "$mon" || true
-echo "$(date -Is) exit=$status" >> "$AGENT_LOG_DIR/settings.log"
-sed -i 's/\r$//' "$AGENT_LOG_DIR/console.log"
-tail -8 "$AGENT_LOG_DIR/console.log"
+if [[ $# != 4 || ! $4 =~ ^[a-zA-Z0-9_-]+$ ]]; then
+  echo 'Usage: bash run.sh MB CPU true|false run-name' >&2
+  exit 2
+fi
+command -v docker >/dev/null || { echo 'Docker CLI가 필요합니다. Docker Desktop 또는 Docker Engine을 준비하세요.' >&2; exit 1; }
+docker info >/dev/null || { echo 'Docker 엔진 연결을 확인하세요.' >&2; exit 1; }
+for arch in x86 arm64; do
+  [[ -s agent-leak-app-$arch ]] || { echo "원본 ZIP에서 agent-leak-app-$arch 파일을 꺼내세요." >&2; exit 1; }
+done
+out="$PWD/evidence/docker"
+mkdir -p "$out"
+[[ ! -e "$out/$4" ]] || { echo "이미 존재하는 기록입니다. 새 이름을 지정하세요: $4" >&2; exit 1; }
+docker build -t codyssey42:local .
+echo "기록 위치: $out/$4"
+exec docker run --rm --init --network none \
+  --cpus=1 --memory=1g --memory-swap=1g \
+  -v "$PWD/agent-leak-app-x86:/input/agent-leak-app-x86:ro" \
+  -v "$PWD/agent-leak-app-arm64:/input/agent-leak-app-arm64:ro" \
+  -v "$out:/mission/evidence" \
+  codyssey42:local "$@"
