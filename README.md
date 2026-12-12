@@ -7,7 +7,6 @@
 | [MemoryGuard 종료](reports/oom.md) | MEMORY_LIMIT 50 → 150 MB | RSS, 힙, 종료 시간 |
 | [CPU Watchdog](reports/cpu.md) | CPU_MAX_OCCUPY 100 → 40 | top, 앱 부하, 종료 여부 |
 | [교착상태](reports/deadlock.md) | MULTI_THREAD_ENABLE true → false | PID, 스레드 대기, 로그 진행 |
-| [보너스 · 스케줄링 추론](reports/scheduling.md) | 정상 구간 | 워커별 시각과 실행 순서 |
 
 ## 실행 준비
 
