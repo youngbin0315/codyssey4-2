@@ -1,0 +1,10 @@
+2026-12-12 22:26:42,092 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-12 22:26:42,094 [INFO] Agent listening at port 15034
+2026-12-12 22:26:44,134 [INFO] [MemoryWorker] Current Heap: 25MB
+2026-12-12 22:26:47,188 [INFO] [MemoryWorker] Current Heap: 50MB
+2026-12-12 22:26:50,233 [INFO] [MemoryWorker] Current Heap: 75MB
+2026-12-12 22:26:53,304 [INFO] [MemoryWorker] Current Heap: 100MB
+2026-12-12 22:26:56,359 [INFO] [MemoryWorker] Current Heap: 125MB
+2026-12-12 22:26:59,442 [INFO] [MemoryWorker] Current Heap: 150MB
+2026-12-12 22:26:59,446 [CRITICAL] [MemoryGuard] Memory limit exceeded (150MB >= 150MB) / (Recommend Over 256MB)
+2026-12-12 22:26:59,452 [CRITICAL] [MemoryGuard] Self-terminating process 34 to prevent system instability.

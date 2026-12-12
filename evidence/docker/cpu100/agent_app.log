@@ -1,0 +1,12 @@
+2026-12-12 22:28:03,707 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-12 22:28:03,709 [INFO] Agent listening at port 15034
+2026-12-12 22:28:05,720 [INFO] [CpuWorker] Started. Maximum CPU Limit: 100%
+2026-12-12 22:28:05,729 [INFO] [CpuWorker] Current Load: 5.00%
+2026-12-12 22:28:08,851 [INFO] [CpuWorker] Current Load: 8.15%
+2026-12-12 22:28:11,966 [INFO] [CpuWorker] Current Load: 16.36%
+2026-12-12 22:28:15,115 [INFO] [CpuWorker] Current Load: 25.93%
+2026-12-12 22:28:18,255 [INFO] [CpuWorker] Current Load: 29.06%
+2026-12-12 22:28:21,377 [INFO] [CpuWorker] Current Load: 39.04%
+2026-12-12 22:28:24,496 [INFO] [CpuWorker] Current Load: 47.30%
+2026-12-12 22:28:27,619 [INFO] [CpuWorker] Current Load: 54.22%
+2026-12-12 22:28:27,722 [CRITICAL] [CpuWorker] CPU Threshold Violated! (54.22%).

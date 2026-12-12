@@ -1,0 +1,197 @@
+2026-12-12T22:27:01+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     23      21 agent-leak-app        00:00 80.0  0.0  2120 Rs+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     23      23 Rs+  66.6  2120 -                        agent-leak-app
+2026-12-12T22:27:02+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:01  3.2  0.2 17780 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SN+   3.2 17780 poll_schedule_timeout.co agent-leak-app
+2026-12-12T22:27:04+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:02  1.6  0.2 17780 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SN+   1.6 17780 poll_schedule_timeout.co agent-leak-app
+2026-12-12T22:27:05+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:03  1.0  0.2 17780 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SN+   1.0 17780 poll_schedule_timeout.co agent-leak-app
+2026-12-12T22:27:06+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:04  0.8  0.2 17780 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SN+   0.8 17780 poll_schedule_timeout.co agent-leak-app
+2026-12-12T22:27:07+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:06  0.6  0.2 17780 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SN+   0.6 17780 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):      34 ubuntu    30  10  170080  17844   9488 S  10.0   0.3   0:00.05 agent-l+
+2026-12-12T22:27:09+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:07  0.6  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.5 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 poll_schedule_timeout.co agent-leak-app
+     34      76 SNl+  0.0 17844 poll_schedule_timeout.co agent-leak-app
+2026-12-12T22:27:10+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:08  0.5  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.4 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 poll_schedule_timeout.co agent-leak-app
+     34      76 SNl+  0.0 17844 poll_schedule_timeout.co agent-leak-app
+2026-12-12T22:27:11+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:09  0.5  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.4 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:12+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:11  0.4  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.3 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:13+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:12  0.4  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.3 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:15+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:13  0.3  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.2 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:16+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:14  0.3  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.2 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:17+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:16  0.3  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.2 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:18+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:17  0.2  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.2 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:20+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:18  0.2  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.2 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:21+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:19  0.2  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.2 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:22+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:21  0.2  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:23+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:22  0.2  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:25+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:23  0.2  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:26+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:24  0.2  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:27+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:26  0.1  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:28+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:27  0.1  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:30+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:28  0.1  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:31+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:29  0.1  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:32+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:31  0.1  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:33+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:32  0.1  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:35+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:33  0.1  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:36+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:34  0.1  0.3 17844 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SNl+  0.1 17844 futex_do_wait            agent-leak-app
+     34      75 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+     34      76 SNl+  0.0 17844 futex_do_wait            agent-leak-app
+2026-12-12T22:27:37+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     23      21 agent-leak-app        00:36  0.1  0.0     0 Zs
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     23      23 Zs    0.1     0 -                        agent-leak-app

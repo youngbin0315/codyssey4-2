@@ -6,6 +6,12 @@
 
 ## 2. Evidence & Logs (증거 자료)
 
+### Docker 재현
+
+각각 독립된 컨테이너에서 실행했다. [50 MB](../evidence/docker/mem50/monitor.log)에서는 작업 PID 34의 RSS가 17,776 → 43,380 KiB로 늘고 약 6초 뒤 [자체 종료](../evidence/docker/mem50/console.log)됐다. [150 MB](../evidence/docker/mem150/monitor.log)에서는 17,788 → 145,808 KiB로 늘고 약 19초 뒤 [같은 정책으로 종료](../evidence/docker/mem150/console.log)됐다. 두 컨테이너 모두 앱의 MemoryGuard 메시지와 종료 코드 137이 남았다.
+
+### WSL2 직접 실행
+
 ![두 실험의 관제 및 콘솔 발췌](../evidence/Memory.jpg)
 
 | MEMORY_LIMIT | PID | monitor.sh에서 관측한 RSS (KiB) | 시작 → 종료(KST) |

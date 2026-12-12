@@ -1,0 +1,27 @@
+2026-12-12T22:26:34+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     23      21 agent-leak-app        00:00 71.4  0.0  2064 Rs+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     23      23 Rs+  85.7  2064 -                        agent-leak-app
+2026-12-12T22:26:35+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:01  7.0  0.2 17776 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SN+   7.0 17776 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):      34 ubuntu    30  10   48220  43380   9484 S  30.0   0.7   0:00.11 agent-l+
+2026-12-12T22:26:37+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:02  4.6  0.7 43380 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SN+   4.6 43380 poll_schedule_timeout.co agent-leak-app
+2026-12-12T22:26:38+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:03  3.0  0.7 43380 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SN+   3.0 43380 poll_schedule_timeout.co agent-leak-app
+2026-12-12T22:26:39+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+     34      23 agent-leak-app        00:04  2.2  0.7 43380 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+     34      34 SN+   2.2 43380 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):      34 ubuntu    30  10   73824  56736   9484 R  20.0   1.0   0:00.13 agent-l+

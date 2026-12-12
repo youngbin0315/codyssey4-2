@@ -6,6 +6,12 @@
 
 ## 2. Evidence & Logs (증거 자료)
 
+### Docker 재현
+
+[컨테이너 앱 로그](../evidence/docker/blocked/agent_app.log)는 22:27:10.789에 두 번째 BLOCKED를 기록한 뒤 멈췄다. [관제 로그](../evidence/docker/blocked/monitor.log)에서 22:27:33에도 PID 34가 존재했고 LWP 75와 76은 각각 CPU 0.0%, futex_do_wait 상태였다. 36초 제한으로 실험을 끝냈다. [false 대조군](../evidence/docker/cpu40/agent_app.log)은 이후에도 CPU 부하가 40%까지 두 번 오르며 작업을 계속했다.
+
+### WSL2 직접 실행
+
 ![락 획득과 대기 및 대조군의 진행 기록](../evidence/Deadlock.jpg)
 
 [마지막 앱 로그](../evidence/blocked/agent_app.log) 발췌
