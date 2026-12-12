@@ -1,0 +1,13 @@
+agent-leak-app-*
+*.zip
+.DS_Store
+evidence/*
+!evidence/*.png
+!evidence/*.jpg
+!evidence/mem50/
+!evidence/mem150/
+!evidence/cpu100/
+!evidence/stable/
+!evidence/blocked/
+!evidence/lock-before/
+

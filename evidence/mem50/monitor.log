@@ -1,0 +1,26 @@
+2026-12-12T20:16:59+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2068    2066 agent-leak-app        00:00  100  0.0  2028 Rs+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2068    2068 Rs+   100  2028 -                        agent-leak-app
+2026-12-12T20:17:00+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2079    2068 agent-leak-app        00:01  3.3  0.3 17876 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2079    2079 SN+   3.2 17876 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2079 ybseo     30  10   48680  43480   9692 S  40.0   0.7   0:00.08 agent-l+
+2026-12-12T20:17:01+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2079    2068 agent-leak-app        00:02  3.2  0.7 43480 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2079    2079 SN+   3.2 43480 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:17:02+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2079    2068 agent-leak-app        00:03  2.1  0.7 43480 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2079    2079 SN+   2.1 43480 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:17:04+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2079    2068 agent-leak-app        00:04  1.6  0.7 43480 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2079    2079 SN+   1.6 43480 poll_schedule_timeout.co agent-leak-app

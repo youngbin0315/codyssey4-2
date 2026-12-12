@@ -1,0 +1,327 @@
+2026-12-12T20:17:51+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2456    2454 agent-leak-app        00:00 85.7  0.0  2028 Rs+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2456    2456 Rs+  75.0  2028 -                        agent-leak-app
+2026-12-12T20:17:53+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:01  8.2  0.3 17908 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SN+   8.1 17908 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10   23076  17972   9784 S  10.0   0.3   0:00.11 agent-l+
+2026-12-12T20:17:54+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:02  4.4  0.3 17972 SN+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 DN+   4.4 17972 p9_client_rpc            agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  197168  43780   9784 S  40.0   0.7   0:00.16 agent-l+
+2026-12-12T20:17:55+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:03  4.2  0.7 43780 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  3.2 43780 futex_do_wait            agent-leak-app
+   2467    2484 SNl+  7.1 43780 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.0 43780 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:17:56+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:04  3.2  0.7 43780 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  2.4 43780 futex_do_wait            agent-leak-app
+   2467    2484 SNl+  1.7 43780 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.0 43780 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:17:58+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:06  2.5  0.7 43780 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  1.9 43780 futex_do_wait            agent-leak-app
+   2467    2484 SNl+  1.0 43780 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.0 43780 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  222772  69392   9784 S   9.1   1.2   0:00.21 agent-l+
+2026-12-12T20:17:59+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:07  2.8  1.1 69392 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  1.5 69392 futex_do_wait            agent-leak-app
+   2467    2484 SNl+  1.6 69392 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.2 69392 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:00+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:08  2.4  1.1 69392 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  1.3 69392 futex_do_wait            agent-leak-app
+   2467    2484 SNl+  1.2 69392 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.1 69392 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  248376  94548   9784 S  30.0   1.6   0:00.24 agent-l+
+2026-12-12T20:18:01+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:10  2.7  1.6 94996 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  1.2 94996 futex_do_wait            agent-leak-app
+   2467    2484 SNl+  1.4 94996 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.6 94996 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:03+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:11  2.4  1.6 94996 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  1.0 94996 futex_do_wait            agent-leak-app
+   2467    2484 SNl+  1.2 94996 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.5 94996 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:04+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:12  2.1  1.6 97596 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.9 103080 futex_do_wait           agent-leak-app
+   2467    2484 RNl+  1.1 103136 -                       agent-leak-app
+   2467    2485 SNl+  0.4 103144 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  273980 120600   9784 S  30.8   2.0   0:00.36 agent-l+
+2026-12-12T20:18:05+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:13  2.6  2.0 120600 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.8 120600 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.5 120600 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.6 120600 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:06+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:15  2.3  2.0 120600 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.7 120600 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.3 120600 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.5 120600 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  299584 146204   9784 S  50.0   2.5   0:00.41 agent-l+
+2026-12-12T20:18:08+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:16  2.7  2.4 146204 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.7 146204 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.6 146204 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.7 146204 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:09+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:17  2.5  2.4 146204 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.6 146204 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.4 146204 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.7 146204 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  325188 171808   9784 S  20.0   2.9   0:00.47 agent-l+
+2026-12-12T20:18:10+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:18  2.5  2.8 171808 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.6 171808 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.4 171808 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.6 171808 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  325188 171808   9784 S  20.0   2.9   0:00.52 agent-l+
+2026-12-12T20:18:11+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:20  2.5  2.8 171808 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.5 171808 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.3 171808 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 171808 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:13+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:21  2.4  2.8 171808 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.5 171808 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.2 171808 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 171808 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  350792 197412   9784 S  40.0   3.3   0:00.58 agent-l+
+2026-12-12T20:18:14+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:22  2.5  3.3 197412 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.5 197412 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.3 197412 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 197412 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:15+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:23  2.4  3.3 197412 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.5 197412 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.2 197412 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 197412 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  376396 223016   9784 S  30.0   3.8   0:00.61 agent-l+
+2026-12-12T20:18:16+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:24  2.4  3.7 223016 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.4 223016 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.2 223016 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 223016 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  376396 223016   9784 S  27.3   3.8   0:00.64 agent-l+
+2026-12-12T20:18:18+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:26  2.4  3.7 223016 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.4 223016 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.2 223016 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 223016 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:19+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:27  2.3  3.7 223016 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.4 223016 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 223016 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 223016 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  402000 248620   9784 S  20.0   4.2   0:00.66 agent-l+
+2026-12-12T20:18:20+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:28  2.4  4.1 248620 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.4 248620 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 248620 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 248620 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:21+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:29  2.3  4.1 248620 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.4 248620 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 248620 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 248620 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  427604 274224   9784 S  20.0   4.6   0:00.72 agent-l+
+2026-12-12T20:18:23+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:31  2.3  4.6 274224 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.3 274224 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.2 274224 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 274224 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  427604 274224   9784 S  27.3   4.6   0:00.75 agent-l+
+2026-12-12T20:18:24+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:32  2.3  4.6 274224 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.3 274224 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 274224 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 274224 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:25+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:33  2.2  4.6 274224 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.3 274224 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 274224 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 274224 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  453208 299828   9784 S  40.0   5.1   0:00.82 agent-l+
+2026-12-12T20:18:26+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:34  2.3  5.0 299828 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.3 299828 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 299828 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 299828 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:27+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:36  2.2  5.0 299828 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.3 299828 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 299828 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 299828 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  478812 325432   9784 S  40.0   5.5   0:00.86 agent-l+
+2026-12-12T20:18:29+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:37  2.3  5.4 325432 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.3 325432 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 325432 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 325432 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  478812 325432   9784 S  20.0   5.5   0:00.88 agent-l+
+2026-12-12T20:18:30+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:38  2.2  5.4 325432 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.3 325432 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 325432 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 325432 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:31+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:39  2.2  5.4 325432 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.3 325432 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.0 325432 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 325432 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  504416 351036   9784 S  20.0   5.9   0:00.93 agent-l+
+2026-12-12T20:18:32+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:41  2.2  5.9 351036 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 351036 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 351036 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.9 351036 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:34+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:42  2.1  5.9 351036 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 351036 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 351036 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 351036 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  530020 369280   9784 S  20.0   6.2   0:00.95 agent-l+
+2026-12-12T20:18:35+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:43  2.2  6.3 376640 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 376640 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 376640 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 376640 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  530020 376640   9784 S  10.0   6.4   0:00.97 agent-l+
+2026-12-12T20:18:36+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:44  2.1  6.3 376640 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 376640 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 376640 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 376640 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:37+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:46  2.1  6.3 376640 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 376640 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 376640 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 376640 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  555624 402244   9784 S  20.0   6.8   0:01.02 agent-l+
+2026-12-12T20:18:39+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:47  2.1  6.7 402244 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 402244 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 402244 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 402244 poll_schedule_timeout.co agent-leak-app
+2026-12-12T20:18:40+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:48  2.1  6.7 402244 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 402244 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 402244 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 402244 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  581228 427848   9784 S  30.0   7.2   0:01.05 agent-l+
+2026-12-12T20:18:41+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:49  2.1  7.2 427848 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 427848 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 427848 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 427848 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  581228 427848   9784 S  10.0   7.2   0:01.06 agent-l+
+2026-12-12T20:18:42+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:51  2.0  7.2 427848 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 427848 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 427848 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.8 427848 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  606832 453452   9784 S  30.0   7.6   0:01.09 agent-l+
+2026-12-12T20:18:44+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:52  2.0  7.6 453452 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 453452 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 453452 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.7 453452 poll_schedule_timeout.co agent-leak-app
+top peak (PID USER PR NI VIRT RES SHR S %CPU %MEM TIME+ COMMAND):    2467 ybseo     30  10  606832 453452   9784 S  10.0   7.6   0:01.10 agent-l+
+2026-12-12T20:18:45+09:00
+    PID    PPID COMMAND             ELAPSED %CPU %MEM   RSS STAT
+   2467    2456 agent-leak-app        00:53  2.0  7.6 453452 SNl+
+    PID     LWP STAT %CPU   RSS WCHAN                    COMMAND
+   2467    2467 SNl+  0.2 453452 futex_do_wait           agent-leak-app
+   2467    2484 SNl+  1.1 453452 poll_schedule_timeout.co agent-leak-app
+   2467    2485 SNl+  0.7 453452 poll_schedule_timeout.co agent-leak-app
