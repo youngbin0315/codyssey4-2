@@ -18,24 +18,32 @@ cd codyssey4-2
 unzip -n ~/Downloads/agent-app-leak.zip agent-leak-app-x86 agent-leak-app-arm64
 ```
 
-### 교육장 Mac
+### 기본 실행 · WSL2 또는 Linux
+
+제출 증거는 모두 Docker 없이 WSL2에서 수집했다. Ubuntu의 bash, procps, util-linux, coreutils가 필요하다. 일반 사용자로 저장소 루트에서 다음 함수를 정의한다. 공유망에서는 15034 포트를 외부에 열지 않는다.
+
+```bash
+mission() { bash run.sh "$@"; }
+```
+
+아래 시연 순서로 바로 이동한다.
+
+### 선택 실행 · 교육장 Mac 또는 Docker가 있는 Linux
 
 두 파일 모두 Linux ELF다. Docker Desktop 등 Linux 컨테이너를 실행할 수 있는 환경이 필요하다. Docker가 호스트 기본 아키텍처를 사용하면 Apple Silicon은 arm64, Intel은 x86 파일이 선택된다. 이미지 빌드에는 인터넷이 필요하다. 실제 교육장 Mac에서는 아직 검증하지 않았다.
 
 ```bash
 docker build -t codyssey42 .
-mission() { docker run --rm --init --network none -v "$PWD:/mission" codyssey42 "$@"; }
+mkdir -p evidence/docker
+mission() {
+  docker run --rm --init --network none \
+    --cpus=1 --memory=1g --memory-swap=1g \
+    -v "$PWD:/mission:ro" -v "$PWD/evidence/docker:/mission/evidence" \
+    codyssey42 "$@"
+}
 ```
 
-컨테이너 내부에서만 15034를 사용한다. 포트 공개 옵션은 필요 없다. 저장소 폴더는 Docker와 공유할 수 있고 쓰기 가능해야 한다.
-
-### WSL2 또는 Linux
-
-Ubuntu의 bash, procps, util-linux, coreutils가 필요하다. 일반 사용자로 저장소 루트에서 다음 함수를 정의한다. 공유망에서는 15034 포트를 외부에 열지 않는다.
-
-```bash
-mission() { bash run.sh "$@"; }
-```
+컨테이너에서는 15034를 외부에 공개하지 않는다. CPU 1개 분량과 메모리 1 GiB는 컨테이너 전체의 한도다. 앱의 CPU_MAX_OCCUPY 설정과 별개다. 컨테이너 일반 사용자에게 evidence/docker 쓰기 권한이 필요하다. Docker 실행은 미검증이며 아래 명령의 결과는 호스트의 evidence/docker/실험명 폴더에 별도로 남는다.
 
 ## 시연 순서
 
@@ -53,6 +61,8 @@ mission 512 40 false demo-stable
 
 ```bash
 tail -f evidence/demo-lock/console.log evidence/demo-lock/monitor.log
+# Docker로 시연할 때는 위 명령 대신 다음 경로를 사용한다.
+tail -f evidence/docker/demo-lock/console.log evidence/docker/demo-lock/monitor.log
 ```
 
 run.sh는 임시 AGENT_HOME 아래 upload_files와 api_keys/secret.key를 준비하고 AGENT_LOG_DIR을 실험별 폴더로 지정한다. 앱의 부팅 검사 6개를 console.log에서 확인한다. settings.log에는 시작 설정과 자연 종료 시 종료 코드가 남는다. agent_app.log는 앱 자체 기록이다.
